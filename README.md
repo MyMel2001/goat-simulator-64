@@ -1,6 +1,7 @@
 # GOAT SIMULATOR 64 — Player Manual
 
 *A demake of Goat Simulator for the Commodore 64.*
+Note that this new LICENSE file change is hereby retroactively applied to any new project using this work.
 
 ---
 
