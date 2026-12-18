@@ -23,7 +23,7 @@ The game has two modes. **Time Attack** gives you 120 seconds to score as much a
 
 ## Loading and Starting
 
-1. Load and run the program with `RUN`.
+1. Load and run the program with `LOAD"*",8,1` FOLLOWED BY `RUN`.
 2. The title screen appears. Press **SPACE**.
 3. Choose a mode (see Game Modes).
 4. Choose a map (see Maps).
